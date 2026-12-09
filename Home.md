@@ -9,6 +9,7 @@ SCCT is based on Unreal Engine 2 technology, so those familiar with legacy Unrea
 This wiki documents the Unreal Editor used by Splinter Cell: Chaos Theory, including its differences from the original Unreal Engine 2 editor and any changes introduced by Enhanced SCCT.
 
 ### Table of Contents
+- [Lighting](Lighting)
 - [Map Packaging](Map-Packaging)
 
 ## UnrealScript
